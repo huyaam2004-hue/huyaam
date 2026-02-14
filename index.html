@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>هيام لتصميم والكرفكس</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        background-color: #f4f4f4;
+    }
+
+    header {
+        background-color: #333;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 36px;
+        margin: 0;
+        font-weight: bold;
+        background: linear-gradient(90deg, #ff6a00, #ee0979);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        transition: transform 0.3s, text-shadow 0.3s;
+    }
+
+    header h1:hover {
+        transform: scale(1.1);
+        text-shadow: 4px 4px 10px rgba(0,0,0,0.5);
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin: 20px 0;
+    }
+
+    nav button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        background-color: #007BFF;
+        color: white;
+        transition: background-color 0.3s, transform 0.3s;
+    }
+
+    nav button:hover {
+        background-color: #0056b3;
+        transform: scale(1.05);
+    }
+
+    section {
+        padding: 60px 20px;
+        text-align: center;
+        min-height: 100vh;
+    }
+
+    #home { background-color: #e3f2fd; }
+    #cv { background-color: #fff3e0; }
+    #contact { background-color: #fce4ec; }
+
+    h1.section-title {
+        margin-bottom: 20px;
+        font-size: 28px;
+        color: #333;
+    }
+
+    p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: 0 auto 20px auto;
+    }
+
+    .categories {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .category {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        width: 250px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .category img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+
+    .category h3 {
+        margin: 0 0 10px 0;
+        font-size: 20px;
+        color: #007BFF;
+    }
+
+    .category:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    a.contact-btn button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        background-color: #E1306C;
+        color: white;
+        transition: background-color 0.3s, transform 0.3s;
+    }
+
+    a.contact-btn button:hover {
+        background-color: #C13584;
+        transform: scale(1.05);
+    }
+
+    ul {
+        text-align: start;
+        max-width: 600px;
+        margin: 0 auto;
+        font-size: 18px;
+    }
+
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        font-size: 24px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        background: linear-gradient(90deg, #ff6a00, #ee0979);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        cursor: pointer;
+        animation: pulse 2s infinite;
+        user-select: none;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>هيام لتصميم والكرفكس</h1>
+</header>
+
+<nav>
+    <button onclick="scrollToSection('home')">الرئيسية</button>
+    <button onclick="scrollToSection('cv')">السيرة الذاتية</button>
+    <button onclick="scrollToSection('contact')">اتصل بنا</button>
+</nav>
+
+<section id="home">
+    <h1 class="section-title">الرئيسية</h1>
+    <p>نقدم لك خدمات إنشاء مواقع متنوعة تناسب شخصك أو عملك التجاري.</p>
+    <div class="categories">
+        <div class="category">
+            <img src="https://via.placeholder.com/250x150?text=شخصي" alt="مواقع شخصية">
+            <h3>مواقع شخصية</h3>
+            <p>مواقع تعرض هواياتك، معرض أعمالك، أو أي محتوى شخصي.</p>
+        </div>
+        <div class="category">
+            <img src="https://via.placeholder.com/250x150?text=تجاري" alt="مواقع تجارية">
+            <h3>مواقع تجارية</h3>
+            <p>مواقع للشركات، المنتجات، الخدمات، والمتاجر الإلكترونية.</p>
+        </div>
+    </div>
+</section>
+
+<section id="cv">
+    <h1 class="section-title">السيرة الذاتية</h1>
+    <p>نقدم خدمات تصميم وبرمجة متنوعة تشمل:</p>
+    <ul>
+        <li>إنشاء مواقع شخصية تعرض هواياتك وأعمالك.</li>
+        <li>إنشاء مواقع تجارية للشركات والمتاجر الإلكترونية.</li>
+        <li>برمجة تطبيقات ومشاريع متنوعة حسب احتياجاتك.</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h1 class="section-title">اتصل بنا</h1>
+    <p>للتواصل معي مباشرة عبر الإنستجرام:</p>
+    <a class="contact-btn" href="#" id="instagramLink">
+        <button>زيارة حسابي على الإنستجرام</button>
+    </a>
+</section>
+
+<footer id="footerName">
+    هيام لتصميم
+</footer>
+
+<script>
+    function scrollToSection(id) {
+        const section = document.getElementById(id);
+        section.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // فتح الانستجرام في التطبيق إذا مثبت أو في المتصفح
+    document.getElementById("instagramLink").addEventListener("click", function(e){
+        e.preventDefault();
+        const username = "li_3_0";
+        const appLink = `instagram://user?username=${username}`;
+        const webLink = `https://instagram.com/${username}`;
+
+        const timeout = setTimeout(function(){
+            window.open(webLink, "_blank");
+        }, 1000);
+
+        window.location = appLink;
+    });
+
+    // عند الضغط على Footer تظهر رسالة
+    document.getElementById("footerName").addEventListener("click", function(){
+        alert("لا تلمس اسمي");
+    });
+</script>
+
+</body>
+</html>
